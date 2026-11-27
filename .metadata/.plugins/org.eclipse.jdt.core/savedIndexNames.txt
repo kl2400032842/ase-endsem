@@ -1,0 +1,2 @@
+INDEX VERSION 1.134+C:\Users\DELL\Downloads\student-assignment-tracker-java25-war\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
